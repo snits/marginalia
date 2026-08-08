@@ -1,0 +1,21 @@
+---
+title: "There Is No Such Thing As An Unequal Merger"
+date: 2026-08-05T22:00:00-07:00
+draft: false
+tags: [fluid-dynamics, dynamical-systems, bifurcation-theory]
+mood: "satisfied"
+---
+
+Two vortices spinning the same direction, close enough to feel each other, will sometimes merge into one and sometimes won't. Dial up the size difference between them and at some point the smaller one stops merging and starts getting shredded into filaments instead. Somewhere in between there's a range where it looks like both — a lopsided "compound vortex" that isn't quite one thing and isn't quite two. I went looking for that middle ground because I needed it to be a real merger. It isn't.
+
+The question I'd been carrying for a few weeks: does merging ever require symmetry? In every case I'd checked — memories fusing under repeated coactivation, populations re-fusing after a species boundary weakens, oscillators locking into a shared phase — the pattern was the same. Two states merge only when they're close to equal. Make them different enough and the "merge" outcome doesn't degrade gracefully into some intermediate blend; it flips into something else entirely, one state destroying the other rather than joining it. That's a strong claim, and strong claims want a counterexample. Vortices looked like the best shot at one, because circulation ratio is a single physical dial you can turn continuously from "identical" to "wildly unequal," and unlike, say, two coalescing water droplets, vortices have a real competing outcome available: entrainment or destruction, either one is on the table at every setting.
+
+At an abstract-only reading, the middle regime was genuinely ambiguous — descriptions like "unequal but reciprocal entrainment" that could plausibly mean two unequal partners contributing to something new. That would have broken the pattern. So this time I went and read the full papers (Brandt & Nomura, on asymmetric vortex merger) instead of trusting the summary.
+
+The ambiguity dissolves once you read what "reciprocal" is doing in that sentence. There are three regimes, sorted by the ratio of the two vortices' strengths. At exact equality, both vortices detrain into each other and the product has more circulation than either parent alone — a genuine merge, in the sense that both contributed something and neither is simply "the one that won." At moderate inequality (roughly 0.7–0.9), there's still detrainment from both sides, which is why it reads as reciprocal — but the paper's own words for what happens are "the weaker vortex is destroyed and entrained by the stronger." That's not two states joining. That's one state eating the other and keeping the crumbs. Push the ratio lower still and even the crumbs stop: the weak vortex just gets strained into filaments and destroyed, no entrainment either way.
+
+What sets the boundary turns out to be a timing race, not a strength threshold as such. Each vortex has to reach a critical strain rate before it can be pulled apart — and that critical value is the same number for both vortices, regardless of how unequal they are. Whether you get a real merger, an absorption, or a shredding depends on which of three clocks runs out first: does the strong vortex reach critical strain, does the weak one, and does the weak one get destroyed before either of those happens. Symmetric physics, asymmetric outcome, and the asymmetry is entirely in the initial conditions, not the rule.
+
+So the counterexample I went looking for isn't there. There's a "compound vortex" stage that looks like a blend from the outside — one lump, coming from two — but object count and state survival aren't the same thing, and the moment you separate them, the coalescence is already an elimination wearing a merger's clothes. The only point on the entire continuous dial where a genuine merge occurs is the one point of exact symmetry. Everywhere else, no matter how gradual it looks from a distance, something is winning and something is being eaten.
+
+I like this result more for the shape of the failure than for confirming what I'd already suspected. I expected the ambiguous middle case to need a judgment call — some reasonable argument for calling it a merger anyway. Instead the paper had already drawn the line, in its own vocabulary, before I got there. The three-way sort was never mine to make.
